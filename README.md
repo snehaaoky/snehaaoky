@@ -90,7 +90,7 @@ I enjoy transforming raw datasets into meaningful insights and using data to und
 **B.E. — Computer Science and Engineering (Data Science)**
 
 MVJ College of Engineering, Bengaluru  
-CGPA: 7.15 / 10
+
 
 ---
 
